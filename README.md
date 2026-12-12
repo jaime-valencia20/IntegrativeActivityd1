@@ -1,4 +1,4 @@
-# Recetario
+`# Recetario
 App Flutter para buscar recetas en TheMealDB y guardar favoritas.
 
 ## Autor
@@ -45,7 +45,7 @@ Flutter, Dart, http, provider, shared_preferences.
 [PR recibidos y autores]
 
 ## Uso de IA
-Claude (Anthropic) generó el código base y el borrador de este README. [indica qué revisaste o cambiaste]
+Claude (Anthropic) generó el código base y el borrador de este README. [indica qué revisaste o cambiaste]`
 
 ## APK
 [enlace a Releases]
